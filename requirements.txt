@@ -1,0 +1,6 @@
+datasets
+seqeval
+scikit-learn
+sklearn-crfsuite
+transformers
+torch
